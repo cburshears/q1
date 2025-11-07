@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhotoMarket – Premium Photography for Sale</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">PhotoMarket</h1>
+      <nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Own Stunning Visuals</h2>
+      <p>Curated high-resolution photos for your creative projects.</p>
+      <a href="#gallery" class="btn">Explore Gallery</a>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="grid">
+        <!-- Photo Card -->
+        <div class="card">
+          <img src="https://picsum.photos/600/400?random=11" alt="Sunset Vista" />
+          <div class="card-info">
+            <h3>Sunset Vista</h3>
+            <p class="price">$15</p>
+            <button onclick="buyPhoto('Sunset Vista')">Buy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/600/400?random=12" alt="Urban Dream" />
+          <div class="card-info">
+            <h3>Urban Dream</h3>
+            <p class="price">$20</p>
+            <button onclick="buyPhoto('Urban Dream')">Buy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/600/400?random=13" alt="Forest Path" />
+          <div class="card-info">
+            <h3>Forest Path</h3>
+            <p class="price">$18</p>
+            <button onclick="buyPhoto('Forest Path')">Buy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/600/400?random=14" alt="Mountain Glow" />
+          <div class="card-info">
+            <h3>Mountain Glow</h3>
+            <p class="price">$22</p>
+            <button onclick="buyPhoto('Mountain Glow')">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section alt">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <p>PhotoMarket is your destination for premium-quality photography. Every image is captured and curated with precision, ready for digital download after purchase.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p>Have a question or custom request? Reach out to us:</p>
+      <p><a href="mailto:info@photomarket.com" class="contact-link">info@photomarket.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 PhotoMarket. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
