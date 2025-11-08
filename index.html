@@ -18,6 +18,48 @@
       </nav>
     </div>
   </header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Upload Button</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col items-center justify-center h-screen bg-gray-100">
+  <div class="bg-white p-6 rounded-2xl shadow-lg w-80 text-center">
+    <label
+      for="photo-upload"
+      class="cursor-pointer inline-block bg-blue-500 hover:bg-blue-600 text-white font-medium px-4 py-2 rounded-xl transition"
+    >
+      Upload Photo
+    </label>
+    <input id="photo-upload" type="file" accept="image/*" class="hidden" />
+    <img
+      id="preview"
+      class="mt-4 rounded-xl w-full hidden"
+      alt="Preview"
+    />
+  </div>
+
+  <script>
+    const upload = document.getElementById('photo-upload');
+    const preview = document.getElementById('preview');
+
+    upload.addEventListener('change', (event) => {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          preview.src = e.target.result;
+          preview.classList.remove('hidden');
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+</html>
 
   <!-- Hero Section -->
   <section id="hero">
